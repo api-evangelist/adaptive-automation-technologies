@@ -119,6 +119,12 @@ Published request limits.
 
 - [Adaptive Automation Technologies Rate Limits](https://apis.io/rate-limits/adaptive-automation-technologies/adaptive-automation-technologies-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Adaptive Automation Technologies Finops](https://apis.io/finops/adaptive-automation-technologies/adaptive-automation-technologies-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -137,18 +143,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.1** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 71.4 |
-| Access clarity | 60.5 |
+| Access clarity | 66.0 |
 
-**Agent readiness 28.6** — agent-ready
+**Agent readiness 28.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,8 +179,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adaptive-automation-technologies/](https://apis.io/providers/adaptive-automation-technologies/).
 
